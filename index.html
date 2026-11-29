@@ -163,6 +163,8 @@ section[id] { scroll-margin-top: 72px; }
 .disclaim { font-size: 12px; color: var(--muted); margin-top: 14px; }
 
 /* cost */
+.cost-pic { border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 4 / 3; box-shadow: 0 24px 60px rgba(18,21,28,.12); }
+.cost-pic img { width: 100%; height: 100%; object-fit: cover; }
 .cost-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
 .receipt { background: #fff; border-radius: 22px; padding: 26px 26px 20px; box-shadow: 0 24px 60px rgba(18,21,28,.1), 0 0 0 1px var(--line); position: relative; }
 .receipt::after { content: ""; position: absolute; left: 0; right: 0; bottom: -10px; height: 20px; background: radial-gradient(circle at 10px -2px, transparent 10px, #fff 10.5px) 0 0 / 20px 20px repeat-x; filter: drop-shadow(0 6px 4px rgba(18,21,28,.05)); }
@@ -428,7 +430,6 @@ footer .wrap { padding-block: 26px; display: flex; flex-wrap: wrap; justify-cont
         <span class="kicker">مسئول‌های خرید</span>
         <h2 class="h2">آدم‌هایی که بازار رو می‌شناسن</h2>
         <p class="sub">هر مسئول پروفایل کامل داره: بازارها، محدوده‌ی تحویل، روزهای کاری و ظرفیت، تأمین‌کننده‌ها و نظر کافه‌هایی که باهاش کار کردن. سفارش اول آزمایشیه؛ اگه راضی نبودی، بدون هزینه عوضش می‌کنی.</p>
-        <p class="disclaim">اسم‌ها و عکس‌ها نمونه‌ان و فقط برای پروتوتایپ استفاده شدن.</p>
       </div>
       <div class="agents">
         <div class="agent"><img src="app/img/nima.jpg" alt=""><b>نیما صالح</b><span class="meta">مرکز تهران · لبنیات، قهوه</span><span class="badge new">جدید، تأییدشده</span></div>
@@ -445,23 +446,12 @@ footer .wrap { padding-block: 26px; display: flex; flex-wrap: wrap; justify-cont
         <span class="kicker">هزینه</span>
         <h2 class="h2">شفاف، قبل از هر سفارش</h2>
         <ul class="price-list">
-          <li><span class="chip" style="background:var(--mint);color:var(--green-deep);width:36px;height:36px;border-radius:12px"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 16c0-3 2.7-5 6-5s6 2 6 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><div><b>دستمزد مسئول خرید</b><span>پایه ۴۰۰٬۰۰۰ تومان، و ۱۵۰٬۰۰۰ تومان برای هر مکان خرید اضافه. برای همه یکسان.</span></div></li>
+          <li><span class="chip" style="background:var(--mint);color:var(--green-deep);width:36px;height:36px;border-radius:12px"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 16c0-3 2.7-5 6-5s6 2 6 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><div><b>دستمزد مسئول خرید</b><span>یه دستمزد پایه، به‌علاوه یه مبلغ اضافه برای خرید از هر مکان اضافه؛ برای همه یکسان.</span></div></li>
           <li><span class="chip" style="background:var(--mint);color:var(--green-deep);width:36px;height:36px;border-radius:12px"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M11 12V2H1v10h10zm0 0h6V8l-2-2.5h-4V12z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="4" cy="14" r="1.8" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="14" r="1.8" stroke="currentColor" stroke-width="1.5"/></svg></span><div><b>ارسال</b><span>بر اساس مسافت مسیر خرید تا کافه، با اسنپ‌باکس.</span></div></li>
           <li><span class="chip" style="background:var(--mint);color:var(--green-deep);width:36px;height:36px;border-radius:12px"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M5 5.5h8M5 9h8M5 12.5h5M3 1.5v15l2-1.5 2 1.5 2-1.5 2 1.5 2-1.5 2 1.5v-15l-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><div><b>قیمت اجناس</b><span>دقیقاً طبق فاکتور فروشنده، با عکس رسید.</span></div></li>
         </ul>
       </div>
-      <div class="receipt" aria-label="نمونه‌ی فاکتور">
-        <h3>فاکتور نمونه <span>سفارش #۱، شنبه ۱۵ آذر</span></h3>
-        <div class="line"><span>۲ کارتن شیر پرچرب</span><span>۱٬۴۴۰٬۰۰۰</span></div>
-        <div class="line"><span>۱ کارتن لیوان ۸ اونس</span><span>۱٬۲۰۰٬۰۰۰</span></div>
-        <div class="line"><span>۳ کیلو دونه‌ی اسپرسو</span><span>۶٬۰۰۰٬۰۰۰</span></div>
-        <div class="sep"></div>
-        <div class="line"><span>دستمزد سارا (پایه + ۲ مکان اضافه)</span><span>۷۰۰٬۰۰۰</span></div>
-        <div class="line"><span>ارسال، ۹٫۸ کیلومتر</span><span>۱۲۰٬۰۰۰</span></div>
-        <div class="sep"></div>
-        <div class="line total"><span>مبلغ کل</span><span>۹٬۴۶۰٬۰۰۰ تومان</span></div>
-        <div class="note">۵ سفارش اول ۵۰٪ تخفیف دستمزد</div>
-      </div>
+      <div class="cost-pic"><img src="img/dried-fruit.jpg" alt="خشکبار و میوه‌ی خشک در بازار"></div>
     </div>
   </section>
 
@@ -475,7 +465,7 @@ footer .wrap { padding-block: 26px; display: flex; flex-wrap: wrap; justify-cont
       </div>
       <div class="markets">
         <article class="market">
-          <img src="app/img/banner.jpg" alt="داخل یک کافه">
+          <img src="img/cafe-space.jpg" alt="فضای داخلی یک کافه با کاشی و طاق آجری">
           <div class="mk-txt"><span class="mk-tag live">فعال</span><h3>قهوه و کافه</h3><p>لبنیات، بسته‌بندی، دونه‌ی قهوه و تره‌بار</p></div>
         </article>
         <article class="market">
