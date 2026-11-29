@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مسئول خرید</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<script>document.documentElement.dir = "rtl"; document.documentElement.lang = "fa";</script>
+<meta name="description" content="کانسپت «مسئول خرید» برای تأمین کافه و رستوران: یه خریدار ثابت که صبح زود از بازار می‌خره و قبل از باز شدن کافه تحویل می‌ده.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Layout: RTL editorial landing — split hero with photo collage, one full-bleed dawn band,
+   an interactive phone that walks the five steps, then quiet white sections. */
+:root {
+  --green: #21AA58;        /* Snapp green */
+  --green-deep: #0F7A3E;
+  --mint: #EAF7EF;
+  --ink: #12151C;
+  --muted: #5B6273;
+  --line: #E5E8EE;
+  --paper: #FFFFFF;
+  --soft: #F5F7F6;
+  --sun: #F2A93B;          /* dawn accent, used once */
+  --orange: #F25C05;
+  --font: "Vazirmatn", Tahoma, sans-serif;
+  --r-lg: 28px; --r-md: 18px; --r-sm: 12px;
+  color-scheme: light;
+}
+html, body { direction: rtl; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.8; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { margin: 0; text-wrap: balance; line-height: 1.25; }
+p { margin: 0; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
+
+/* ---------- header ---------- */
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgba(255,255,255,.86); backdrop-filter: saturate(160%) blur(12px); border-bottom: 1px solid rgba(229,232,238,.7); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 21; background: #fff; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; text-decoration: none; }
+.brand-mark { width: 34px; height: 34px; border-radius: 11px; background: var(--green); display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 18px; }
+.pill { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--mint); color: var(--green-deep); }
+.nav { display: flex; gap: 22px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.nav a { text-decoration: none; }
+.nav a:hover { color: var(--ink); }
+.btn { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 700; font-size: 15px; border-radius: 14px; padding: 12px 20px; text-decoration: none; border: 0; cursor: pointer; transition: transform .2s, box-shadow .2s, background .2s; }
+.btn-green { background: var(--green); color: #fff; box-shadow: 0 8px 22px rgba(33,170,88,.28); }
+.btn-green:hover { background: var(--green-deep); transform: translateY(-1px); }
+.btn-ghost { background: #fff; color: var(--green-deep); box-shadow: inset 0 0 0 1.5px #BFE6CE; }
+.btn-ghost:hover { background: var(--mint); }
+.btn-sm { padding: 9px 14px; font-size: 13px; border-radius: 11px; }
+
+/* ---------- hero ---------- */
+.hero { padding-block: 56px 72px; position: relative; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1.02fr 1fr; gap: 56px; align-items: center; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: var(--green-deep); background: var(--mint); padding: 6px 12px; border-radius: 999px; }
+.eyebrow i { width: 7px; height: 7px; border-radius: 99px; background: var(--green); box-shadow: 0 0 0 4px rgba(33,170,88,.18); }
+.hero h1 { font-size: clamp(36px, 5.2vw, 64px); font-weight: 900; letter-spacing: -0.02em; margin-top: 18px; }
+.hero h1 em { font-style: normal; color: var(--green); position: relative; white-space: nowrap; }
+.hero h1 em::after { content: ""; position: absolute; inset: auto -4px 4px -4px; height: 12px; background: var(--mint); z-index: -1; border-radius: 6px; }
+.hero .lead { font-size: 18px; color: var(--muted); margin-top: 18px; max-width: 34em; }
+.hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.facts { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 34px; padding-top: 22px; border-top: 1px dashed var(--line); font-size: 14px; font-weight: 600; color: var(--ink); }
+.facts span { display: inline-flex; align-items: center; gap: 8px; }
+.facts svg { color: var(--green); flex-shrink: 0; }
+
+.collage { position: relative; min-height: 540px; }
+.collage .blob { position: absolute; inset: 40px 30px 20px 0; border-radius: 48% 52% 44% 56% / 52% 46% 54% 48%; background: radial-gradient(120% 90% at 30% 20%, #DDF4E6 0%, #BFE9D0 55%, #9FDDB9 100%); }
+.collage .photo { position: absolute; inset: 0 70px 40px 40px; border-radius: 34px; overflow: hidden; box-shadow: 0 30px 60px rgba(18,21,28,.18); }
+.collage .photo img { width: 100%; height: 100%; object-fit: cover; }
+.float { position: absolute; background: #fff; border-radius: 18px; box-shadow: 0 18px 40px rgba(18,21,28,.14), 0 0 0 1px rgba(18,21,28,.04); padding: 12px 14px; font-size: 13px; line-height: 1.6; animation: bob 6s ease-in-out infinite; }
+.float b { font-weight: 800; }
+.float .muted { color: var(--muted); font-size: 12px; }
+.f-status { top: 34px; left: 0; width: 230px; }
+.f-status .bar { display: flex; gap: 4px; margin-top: 8px; }
+.f-status .bar i { flex: 1; height: 4px; border-radius: 99px; background: var(--line); }
+.f-status .bar i.on { background: var(--ink); }
+.f-chat { bottom: 120px; right: 0; width: 220px; animation-delay: -2s; padding: 8px; }
+.f-chat img { width: 100%; height: 96px; object-fit: cover; border-radius: 12px; }
+.f-chat p { padding: 6px 4px 0; }
+.f-done { bottom: 18px; left: 60px; display: flex; align-items: center; gap: 10px; animation-delay: -4s; }
+.f-done .tick { width: 34px; height: 34px; border-radius: 99px; background: var(--green); color: #fff; display: grid; place-items: center; }
+.avatar { width: 30px; height: 30px; border-radius: 99px; object-fit: cover; }
+.row { display: flex; align-items: center; gap: 8px; }
+@keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+
+/* ---------- dawn band ---------- */
+.dawn { position: relative; color: #fff; isolation: isolate; }
+.dawn .bg { position: absolute; inset: 0; z-index: -1; }
+.dawn .bg img { width: 100%; height: 100%; object-fit: cover; }
+.dawn .bg.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; background: #0C1016; }
+.dawn .bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(270deg, rgba(12,16,22,.3) 0%, rgba(12,16,22,.62) 45%, rgba(12,16,22,.82) 100%); }
+.dawn .wrap { padding-block: 96px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.clock { font-size: clamp(64px, 10vw, 128px); font-weight: 900; line-height: 1; letter-spacing: -0.04em; color: var(--sun); }
+.dawn h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 800; margin-top: 10px; }
+.dawn p.big { font-size: 18px; color: rgba(255,255,255,.86); margin-top: 18px; max-width: 32em; }
+.stops { margin-top: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 520px; }
+.stop { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(6px); border-radius: 14px; padding: 12px 14px; }
+.stop b { display: block; font-size: 15px; }
+.stop span { font-size: 13px; color: rgba(255,255,255,.75); }
+.pains { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 10px; max-width: 520px; }
+.pains li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: rgba(255,255,255,.9); }
+.pains li::before { content: ""; flex-shrink: 0; width: 8px; height: 8px; border-radius: 99px; background: var(--sun); margin-top: 11px; }
+
+/* ---------- sections ---------- */
+section.block { padding-block: 96px; }
+section[id] { scroll-margin-top: 72px; }
+.kicker { font-size: 13px; font-weight: 800; color: var(--green); letter-spacing: .02em; }
+.h2 { font-size: clamp(28px, 3.6vw, 44px); font-weight: 900; letter-spacing: -0.015em; margin-top: 8px; }
+.sub { color: var(--muted); font-size: 17px; margin-top: 12px; max-width: 40em; }
+.head-center { text-align: center; display: flex; flex-direction: column; align-items: center; }
+
+.pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 48px; }
+.pillar { border-radius: var(--r-lg); overflow: hidden; background: var(--soft); display: flex; flex-direction: column; }
+.pillar .pic { aspect-ratio: 4 / 3; overflow: hidden; }
+.pillar .pic img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.pillar:hover .pic img { transform: scale(1.04); }
+.pillar .txt { padding: 22px 22px 26px; display: grid; gap: 8px; }
+.pillar h3 { font-size: 20px; font-weight: 800; }
+.pillar p { color: var(--muted); font-size: 15px; }
+
+/* how it works */
+.how { background: linear-gradient(180deg, var(--paper) 0%, var(--mint) 100%); }
+.how .wrap { display: grid; grid-template-columns: 1fr 360px; gap: 56px; align-items: center; }
+.steps { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 10px; }
+.step { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; padding: 16px; border-radius: var(--r-md); cursor: pointer; border: 1.5px solid transparent; background: transparent; text-align: right; font: inherit; color: inherit; width: 100%; transition: background .2s, border-color .2s; }
+.step:hover { background: rgba(255,255,255,.6); }
+.step[aria-selected="true"] { background: #fff; border-color: #BFE6CE; box-shadow: 0 12px 30px rgba(15,122,62,.08); }
+.step .n { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-weight: 900; font-size: 18px; background: #fff; color: var(--green-deep); box-shadow: inset 0 0 0 1.5px #BFE6CE; }
+.step[aria-selected="true"] .n { background: var(--green); color: #fff; box-shadow: none; }
+.step h3 { font-size: 17px; font-weight: 800; }
+.step p { font-size: 14px; color: var(--muted); margin-top: 2px; }
+.phone-col { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.phone { width: 320px; height: 670px; max-width: 100%; border-radius: 48px; background: #0E1116; padding: 10px; box-shadow: 0 40px 80px rgba(18,21,28,.28), inset 0 0 0 2px #2A2F38; position: relative; }
+.phone::before { content: ""; position: absolute; top: 18px; left: 50%; transform: translateX(-50%); width: 92px; height: 24px; border-radius: 99px; background: #0E1116; z-index: 2; }
+.screen { width: 300px; height: 650px; border-radius: 38px; overflow: hidden; position: relative; background: #fff; }
+.screen iframe { position: absolute; top: 0; left: 0; width: 375px; height: 812px; border: 0; transform: scale(.8); transform-origin: top left; }
+.phone-note { font-size: 12px; color: var(--muted); text-align: center; }
+
+/* rules */
+.rules { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 44px; }
+.rule { border: 1px solid var(--line); border-radius: var(--r-md); padding: 22px; display: grid; gap: 10px; align-content: start; background: #fff; }
+.chip { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; }
+.rule h3 { font-size: 17px; font-weight: 800; }
+.rule p { color: var(--muted); font-size: 14px; }
+
+/* agents */
+.agents-wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; align-items: center; }
+.agents { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.agent { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 18px 14px; text-align: center; display: grid; justify-items: center; gap: 6px; box-shadow: 0 10px 30px rgba(18,21,28,.06); }
+.agent:nth-child(2) { transform: translateY(-18px); }
+.agent img { width: 76px; height: 76px; border-radius: 99px; object-fit: cover; box-shadow: 0 0 0 4px var(--mint); }
+.agent b { font-size: 15px; }
+.agent .meta { font-size: 12px; color: var(--muted); }
+.agent .badge { font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: #FFF6DB; color: #8A6A00; }
+.agent .badge.new { background: var(--mint); color: var(--green-deep); }
+.disclaim { font-size: 12px; color: var(--muted); margin-top: 14px; }
+
+/* cost */
+.cost-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.receipt { background: #fff; border-radius: 22px; padding: 26px 26px 20px; box-shadow: 0 24px 60px rgba(18,21,28,.1), 0 0 0 1px var(--line); position: relative; }
+.receipt::after { content: ""; position: absolute; left: 0; right: 0; bottom: -10px; height: 20px; background: radial-gradient(circle at 10px -2px, transparent 10px, #fff 10.5px) 0 0 / 20px 20px repeat-x; filter: drop-shadow(0 6px 4px rgba(18,21,28,.05)); }
+.receipt h3 { font-size: 16px; font-weight: 800; display: flex; justify-content: space-between; }
+.receipt h3 span { font-size: 12px; color: var(--muted); font-weight: 600; }
+.line { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; padding-block: 7px; }
+.line span:first-child { color: var(--muted); }
+.line span:last-child { font-weight: 700; }
+.sep { border-top: 1.5px dashed var(--line); margin-block: 8px; }
+.total { font-size: 18px; }
+.total span:first-child { color: var(--ink); font-weight: 800; }
+.total span:last-child { font-weight: 900; color: var(--green-deep); }
+.note { margin-top: 12px; font-size: 13px; background: #FFF6DB; color: #8A6A00; border-radius: 12px; padding: 10px 12px; }
+.price-list { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 14px; }
+.price-list li { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; }
+.price-list b { display: block; font-size: 16px; }
+.price-list span { color: var(--muted); font-size: 14px; }
+
+/* markets */
+.markets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 48px; }
+.market { position: relative; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 4 / 5; background: #0C1016; isolation: isolate; }
+.market img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .6s ease; }
+.market:hover img { transform: scale(1.04); }
+.market::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(12,16,22,0) 40%, rgba(12,16,22,.85) 100%); }
+.mk-txt { position: absolute; inset: auto 0 0 0; padding: 24px; color: #fff; display: grid; gap: 6px; justify-items: start; }
+.mk-txt h3 { font-size: 24px; font-weight: 900; }
+.mk-txt p { font-size: 14px; color: rgba(255,255,255,.85); }
+.mk-tag { font-size: 12px; font-weight: 800; padding: 4px 12px; border-radius: 999px; background: rgba(255,255,255,.92); color: var(--ink); }
+.mk-tag.live { background: var(--green); color: #fff; }
+
+/* final CTA */
+.final { padding-block: 24px 96px; }
+.final .card { border-radius: 36px; overflow: hidden; position: relative; background: var(--green); color: #fff; display: grid; grid-template-columns: 1.1fr .9fr; isolation: isolate; }
+.final .card .txt { padding: 56px 48px; display: grid; gap: 16px; align-content: center; }
+.final h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 900; }
+.final p { color: rgba(255,255,255,.88); font-size: 17px; }
+.final .pic { position: relative; min-height: 320px; }
+.final .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.final .pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(33,170,88,0) 45%, var(--green) 100%); }
+.btn-white { background: #fff; color: var(--green-deep); }
+.btn-white:hover { background: #F0FBF4; }
+.url { font-size: 13px; color: rgba(255,255,255,.8); direction: ltr; text-align: right; user-select: all; }
+
+footer { border-top: 1px solid var(--line); }
+footer .wrap { padding-block: 26px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--muted); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 980px) {
+  .hero .wrap, .how .wrap, .agents-wrap, .cost-wrap, .dawn .wrap, .final .card { grid-template-columns: 1fr; }
+  .collage { min-height: 460px; }
+  .rules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pillars, .markets { grid-template-columns: 1fr; }
+  .market { aspect-ratio: 16 / 11; }
+  .nav { display: none; }
+  .phone-col { order: -1; }
+  .final .pic { min-height: 220px; order: -1; }
+  .final .pic::after { background: linear-gradient(0deg, var(--green) 0%, rgba(33,170,88,0) 60%); }
+  .final .card .txt { padding: 32px 26px 40px; }
+}
+.brand, .btn { white-space: nowrap; }
+@media (max-width: 560px) {
+  .top .pill { display: none; }
+  .hero { padding-block: 32px 48px; }
+  .collage { min-height: 420px; }
+  .collage .photo { inset: 0 30px 50px 20px; }
+  .f-status { width: 200px; top: 14px; }
+  .f-chat { width: 170px; bottom: 110px; }
+  .f-chat img { height: 70px; }
+  .f-done { left: 10px; }
+  .rules { grid-template-columns: 1fr; }
+  .agents { gap: 10px; }
+  .agent { padding: 14px 8px; }
+  .agent img { width: 58px; height: 58px; }
+  .stops { grid-template-columns: 1fr; }
+  section.block { padding-block: 64px; }
+  .dawn .wrap { padding-block: 64px; }
+  .phone { transform: scale(.92); transform-origin: top center; margin-bottom: -50px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .float { animation: none; }
+  html { scroll-behavior: auto; }
+  .pillar .pic img, .market img { transition: none; }
+}
+</style>
+
+
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="مسئول خرید">
+      <span class="brand-mark">م</span>
+      <span>مسئول خرید</span>
+      <span class="pill">کانسپت</span>
+    </a>
+    <nav class="nav" aria-label="بخش‌ها">
+      <a href="#why">چرا</a>
+      <a href="#how">چطور کار می‌کنه</a>
+      <a href="#rules">قاعده‌ها</a>
+      <a href="#cost">هزینه</a>
+      <a href="#markets">بازارها</a>
+    </nav>
+    <a class="btn btn-green btn-sm" href="app/index.html#/home" target="_blank" rel="noopener">امتحان پروتوتایپ</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow"><i></i>تأمین کافه، رستوران و گل‌فروشی</span>
+        <h1>خرید سر صبح کسب‌وکارت رو بسپار به <em>مسئول خرید</em></h1>
+        <p class="lead">یه خریدار حرفه‌ای و ثابت که صبح زود برات خرید می‌کنه، از هر جنس عکس و فاکتور می‌فرسته و همه‌چی رو قبل از باز شدن کسب‌وکارت یک‌جا تحویل می‌ده.</p>
+        <div class="ctas">
+          <a class="btn btn-green" href="app/index.html#/home" target="_blank" rel="noopener">امتحان پروتوتایپ
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14.25 9H3.75M9 3.75L3.75 9L9 14.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#how">چطور کار می‌کنه؟</a>
+        </div>
+        <div class="facts">
+          <span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>قیمت ثابت، بدون مزایده</span>
+          <span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>پرداخت از کیف پول اسنپ</span>
+          <span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>تحویل قبل از ۸ صبح</span>
+        </div>
+      </div>
+
+      <div class="collage" aria-hidden="true">
+        <div class="blob"></div>
+        <div class="photo"><img src="img/hero-owner.jpg" alt=""></div>
+        <div class="float f-status">
+          <div class="row" style="justify-content:space-between"><b>سارا در حال خریده</b><img class="avatar" src="app/img/sara.jpg" alt=""></div>
+          <div class="muted">خرید لبنیات تموم شد؛ رسیدن حدود ۷:۴۰</div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+        </div>
+        <div class="float f-chat">
+          <img src="app/img/chat-milk.jpg" alt="">
+          <p>دامداران تموم شده بود، پگاه گرفتم. تاریخش تا ۲۲ آذره 👍</p>
+        </div>
+        <div class="float f-done">
+          <span class="tick"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><b>تحویل شد ☕</b><div class="muted">شنبه، ساعت ۷:۳۸ صبح، دم کافه</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAWN / PROBLEM -->
+  <section class="dawn" id="why">
+    <div class="bg cols"><img src="img/open-sign.jpg" alt="باریستا در کافه"><img src="img/flower-shop.jpg" alt="ویترین یک گل‌فروشی"><img src="img/kitchen.jpg" alt="آشپزخونه‌ی یک رستوران"></div>
+    <div class="wrap">
+      <div></div>
+      <div>
+        <div class="clock">۵:۳۰</div>
+        <h2>یه کسب‌وکار کوچیک داری و هنوز نگران خرید سر صبحی؟</h2>
+        <p class="big">کافه باشه، رستوران یا گل‌فروشی، قبل از باز شدن مغازه یه نفر باید چند جای مختلف رو بگرده؛ هر جا یه فاکتور، یه قیمت تازه و یه ترافیک دیگه.</p>
+        <div class="stops">
+          <div class="stop"><b>بازار قهوه و کافه</b><span>دونه‌ی قهوه، لیوان، بسته‌بندی</span></div>
+          <div class="stop"><b>بازار لبنیات</b><span>شیر، خامه، پنیر</span></div>
+          <div class="stop"><b>بازار گل</b><span>شاخه‌ی تازه، گلدون، روبان</span></div>
+          <div class="stop"><b>بازار تره‌بار</b><span>سبزی، میوه، لیمو</span></div>
+        </div>
+        <ul class="pains">
+          <li>وقتت صرف رفت‌وآمد می‌شه، نه خود کسب‌وکارت.</li>
+          <li>قیمت و کیفیت هر بار یه جوره و کسی جنس رو قبل از خرید چک نمی‌کنه.</li>
+          <li>پیک فقط جابه‌جا می‌کنه؛ تصمیم‌گیری وسط بازار هنوز با خودته.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="block">
+    <div class="wrap">
+      <div class="head-center">
+        <span class="kicker">راه‌حل</span>
+        <h2 class="h2">یه همکار ثابت، نه یه پیک</h2>
+        <p class="sub">مسئول خرید یه آدم باتجربه‌ست که بازارهای تو رو می‌شناسه، سلیقه‌ت رو یاد می‌گیره و هر هفته تو روزهایی که خودت انتخاب کردی برات خرید می‌کنه. نظر و امتیاز مشتری‌ها بعد از هر سفارش روی پروفایلش می‌مونه؛ هر چی بیشتر امتیاز بگیره، راحت‌تر می‌شه بهش اعتماد کرد.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="pic"><img src="app/img/beans.jpg" alt="دونه‌ی قهوه‌ی رست‌شده"></div>
+          <div class="txt"><h3>از بازار درست می‌خره</h3><p>هر مسئول بازارهای خودش رو داره: لبنیات، قهوه، تره‌بار، گل. اگه تأمین‌کننده‌ی خودت رو داری، از همون می‌خره.</p></div>
+        </article>
+        <article class="pillar">
+          <div class="pic"><img src="img/flowers.jpg" alt="دسته‌گل‌ها در یک گل‌فروشی"></div>
+          <div class="txt"><h3>هر چی می‌خره رو می‌بینی</h3><p>عکس جنس، تاریخ انقضا و فاکتور واقعی تو چت سفارش. اگه چیزی نبود یا گرون‌تر بود، طبق قانون‌های تو عمل می‌کنه یا می‌پرسه.</p></div>
+        </article>
+        <article class="pillar">
+          <div class="pic"><img src="img/courier.jpg" alt="پیک با موتور و بسته‌ها"></div>
+          <div class="txt"><h3>قبل از باز شدن مغازه می‌رسه</h3><p>خرید که تموم شد، اسنپ‌باکس همه‌چی رو یک‌جا از مسیر خرید جمع می‌کنه و دم در تحویل می‌ده.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS (interactive) -->
+  <section class="block how" id="how">
+    <div class="wrap">
+      <div>
+        <span class="kicker">چطور کار می‌کنه</span>
+        <h2 class="h2">از پیدا کردن تا تحویل، در پنج قدم</h2>
+        <p class="sub">روی هر قدم بزن تا همون صفحه رو تو پروتوتایپ ببینی. گوشی کنار، خود پروتوتایپه و می‌شه باهاش کار کرد.</p>
+        <div class="steps" role="tablist" aria-label="قدم‌ها">
+          <button class="step" role="tab" aria-selected="true" data-src="app/index.html?demo=1#/w0">
+            <span class="n">۱</span><span><h3>مسئول خریدت رو پیدا کن</h3><p>بازار رو با روزهای تحویل و چیزهایی که می‌خری فیلتر کن، یا بدون گشتن درخواست بذار تا حداکثر ۵ مسئول مناسب اعلام آمادگی کنن.</p></span>
+          </button>
+          <button class="step" role="tab" aria-selected="false" data-src="app/index.html?demo=1#/c4">
+            <span class="n">۲</span><span><h3>شرایط همکاری رو یه بار بچین</h3><p>تأمین‌کننده‌ها، عکس محصول‌ها و قانون‌ها: اگه قیمت بالا رفت، اگه جنس نبود، اگه تاریخ خوب نبود.</p></span>
+          </button>
+          <button class="step" role="tab" aria-selected="false" data-src="app/index.html?demo=1#/e1">
+            <span class="n">۳</span><span><h3>سفارش بده</h3><p>تعداد هر جنس رو بزن. مبلغ از کیف پول اسنپ رزرو می‌شه و بعد از فاکتور فقط مبلغ واقعی کم می‌شه.</p></span>
+          </button>
+          <button class="step" role="tab" aria-selected="false" data-src="app/index.html?demo=1#/x2">
+            <span class="n">۴</span><span><h3>خرید رو زنده دنبال کن</h3><p>عکس، پیام صوتی و تماس از داخل اپ. استثناها تو چت حل می‌شن، نه با فرم.</p></span>
+          </button>
+          <button class="step" role="tab" aria-selected="false" data-src="app/index.html?demo=1#/e2e">
+            <span class="n">۵</span><span><h3>تحویل، فاکتور، امتیاز</h3><p>فاکتور نهایی رو ببین، به مسئول خریدت امتیاز بده و همون سفارش رو برای دفعه‌ی بعد تکرار کن.</p></span>
+          </button>
+        </div>
+      </div>
+      <div class="phone-col">
+        <div class="phone"><div class="screen"><iframe id="phone" src="app/index.html?demo=1#/w0" title="پروتوتایپ مسئول خرید" loading="lazy"></iframe></div></div>
+        <span class="phone-note">پروتوتایپ زنده، با داده‌ی نمونه</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="block" id="rules">
+    <div class="wrap">
+      <span class="kicker">قاعده‌های محصول</span>
+      <h2 class="h2">چند تصمیم که همه‌چی روش ساخته شده</h2>
+      <div class="rules">
+        <article class="rule">
+          <span class="chip" style="background:#EAF7EF;color:#0F7A3E"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11.6 3H18a1 1 0 011 1v6.4a1 1 0 01-.3.7l-7.6 7.6a1 1 0 01-1.4 0l-6.4-6.4a1 1 0 010-1.4l7.6-7.6a1 1 0 01.7-.3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="15" cy="7" r="1.4" fill="currentColor"/></svg></span>
+          <h3>قیمت ثابته</h3>
+          <p>مسئول‌ها سر قیمت رقابت نمی‌کنن. درخواست حداکثر ۱۲ ساعت، یا تا رسیدن ۵ پیشنهاد، بازه.</p>
+        </article>
+        <article class="rule">
+          <span class="chip" style="background:#F0F1FE;color:#5560F5"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M19 13.5a2 2 0 01-2 2H6.5L3 19V5a2 2 0 012-2h12a2 2 0 012 2v8.5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+          <h3>استثناها تو چت</h3>
+          <p>جنس نبود یا گرون شد؟ مسئول خریدت همون لحظه با عکس، پیام صوتی، متن یا تماس ازت می‌پرسه و با هم تصمیم می‌گیرید.</p>
+        </article>
+        <article class="rule">
+          <span class="chip" style="background:#FFF6DB;color:#8A6A00"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M17 6.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2m0 0a2 2 0 002 2h13a1 1 0 011 1V11h-3a2 2 0 000 4h3v3a1 1 0 01-1 1H5a2 2 0 01-2-2V5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+          <h3>پیش‌پرداخت از کیف پول</h3>
+          <p>موقع ثبت سفارش رزرو می‌شه. اگه مسئول سفارش رو قبول نکنه، کل مبلغ به کیف پول برمی‌گرده.</p>
+        </article>
+        <article class="rule">
+          <span class="chip" style="background:#FFF1E8;color:#F25C05"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="4" y="9.5" width="14" height="9" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 9.5V7a3.5 3.5 0 017 0v2.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <h3>تأمین‌کننده‌ها خصوصی‌ان</h3>
+          <p>اطلاعات تأمین‌کننده‌ها و محصول‌های تو رو فقط خودت و مسئول خریدت می‌بینید.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENTS -->
+  <section class="block" style="background:var(--soft)">
+    <div class="wrap agents-wrap">
+      <div>
+        <span class="kicker">مسئول‌های خرید</span>
+        <h2 class="h2">آدم‌هایی که بازار رو می‌شناسن</h2>
+        <p class="sub">هر مسئول پروفایل کامل داره: بازارها، محدوده‌ی تحویل، روزهای کاری و ظرفیت، تأمین‌کننده‌ها و نظر کافه‌هایی که باهاش کار کردن. سفارش اول آزمایشیه؛ اگه راضی نبودی، بدون هزینه عوضش می‌کنی.</p>
+        <p class="disclaim">اسم‌ها و عکس‌ها نمونه‌ان و فقط برای پروتوتایپ استفاده شدن.</p>
+      </div>
+      <div class="agents">
+        <div class="agent"><img src="app/img/nima.jpg" alt=""><b>نیما صالح</b><span class="meta">مرکز تهران · لبنیات، قهوه</span><span class="badge new">جدید، تأییدشده</span></div>
+        <div class="agent"><img src="app/img/sara.jpg" alt=""><b>سارا احمدی</b><span class="meta">شمال و مرکز تهران · لبنیات، بسته‌بندی، قهوه</span><span class="badge">۴٫۹ ★، ۸۶ خرید</span></div>
+        <div class="agent"><img src="app/img/reza.jpg" alt=""><b>رضا محمدی</b><span class="meta">شمال تهران · بازار قهوه</span><span class="badge">۴٫۸ ★، ۲۱۰ خرید</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COST -->
+  <section class="block" id="cost">
+    <div class="wrap cost-wrap">
+      <div>
+        <span class="kicker">هزینه</span>
+        <h2 class="h2">شفاف، قبل از هر سفارش</h2>
+        <ul class="price-list">
+          <li><span class="chip" style="background:var(--mint);color:var(--green-deep);width:36px;height:36px;border-radius:12px"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 16c0-3 2.7-5 6-5s6 2 6 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><div><b>دستمزد مسئول خرید</b><span>پایه ۴۰۰٬۰۰۰ تومان، و ۱۵۰٬۰۰۰ تومان برای هر مکان خرید اضافه. برای همه یکسان.</span></div></li>
+          <li><span class="chip" style="background:var(--mint);color:var(--green-deep);width:36px;height:36px;border-radius:12px"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M11 12V2H1v10h10zm0 0h6V8l-2-2.5h-4V12z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="4" cy="14" r="1.8" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="14" r="1.8" stroke="currentColor" stroke-width="1.5"/></svg></span><div><b>ارسال</b><span>بر اساس مسافت مسیر خرید تا کافه، با اسنپ‌باکس.</span></div></li>
+          <li><span class="chip" style="background:var(--mint);color:var(--green-deep);width:36px;height:36px;border-radius:12px"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M5 5.5h8M5 9h8M5 12.5h5M3 1.5v15l2-1.5 2 1.5 2-1.5 2 1.5 2-1.5 2 1.5v-15l-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><div><b>قیمت اجناس</b><span>دقیقاً طبق فاکتور فروشنده، با عکس رسید.</span></div></li>
+        </ul>
+      </div>
+      <div class="receipt" aria-label="نمونه‌ی فاکتور">
+        <h3>فاکتور نمونه <span>سفارش #۱، شنبه ۱۵ آذر</span></h3>
+        <div class="line"><span>۲ کارتن شیر پرچرب</span><span>۱٬۴۴۰٬۰۰۰</span></div>
+        <div class="line"><span>۱ کارتن لیوان ۸ اونس</span><span>۱٬۲۰۰٬۰۰۰</span></div>
+        <div class="line"><span>۳ کیلو دونه‌ی اسپرسو</span><span>۶٬۰۰۰٬۰۰۰</span></div>
+        <div class="sep"></div>
+        <div class="line"><span>دستمزد سارا (پایه + ۲ مکان اضافه)</span><span>۷۰۰٬۰۰۰</span></div>
+        <div class="line"><span>ارسال، ۹٫۸ کیلومتر</span><span>۱۲۰٬۰۰۰</span></div>
+        <div class="sep"></div>
+        <div class="line total"><span>مبلغ کل</span><span>۹٬۴۶۰٬۰۰۰ تومان</span></div>
+        <div class="note">۵ سفارش اول ۵۰٪ تخفیف دستمزد</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKETS -->
+  <section class="block" id="markets" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head-center">
+        <span class="kicker">بازارها</span>
+        <h2 class="h2">از کافه شروع می‌شه، به بقیه هم می‌رسه</h2>
+        <p class="sub">هر کسب‌وکار کوچیکی که خرید منظم داره، با همین مسیر کار می‌کنه: آدرس و روزها، درخواست، شرایط همکاری و سفارش. فقط بازارها و دسته‌ها عوض می‌شن.</p>
+      </div>
+      <div class="markets">
+        <article class="market">
+          <img src="app/img/banner.jpg" alt="داخل یک کافه">
+          <div class="mk-txt"><span class="mk-tag live">فعال</span><h3>قهوه و کافه</h3><p>لبنیات، بسته‌بندی، دونه‌ی قهوه و تره‌بار</p></div>
+        </article>
+        <article class="market">
+          <img src="img/flower-stall.jpg" alt="دسته‌گل‌های رنگی در یک بازار گل">
+          <div class="mk-txt"><span class="mk-tag">به‌زودی</span><h3>بازار گل</h3><p>شاخه‌ی تازه، گلدون و لوازم بسته‌بندی گل</p></div>
+        </article>
+        <article class="market">
+          <img src="img/chef.jpg" alt="آشپز در آشپزخونه‌ی رستوران">
+          <div class="mk-txt"><span class="mk-tag">به‌زودی</span><h3>رستوران</h3><p>گوشت و مرغ، سبزی و صیفی، مواد خشک و ظرف یک‌بارمصرف</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final">
+    <div class="wrap">
+      <div class="card">
+        <div class="txt">
+          <h2>پروتوتایپ رو روی گوشیت باز کن</h2>
+          <p>از صفحه‌ی خانه شروع کن، بازار قهوه و کافه رو باز کن و یه سفارش کامل بذار.</p>
+          <div><a class="btn btn-white" href="app/index.html#/home" target="_blank" rel="noopener">باز کردن پروتوتایپ</a></div>
+        </div>
+        <div class="pic"><img src="img/open-sign.jpg" alt="باریستا با تابلوی باز است"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>مسئول خرید، کانسپت محصول برای تأمین کسب‌وکارهای کوچیک. این صفحه سایت رسمی اسنپ نیست.</span>
+    <span>عکس‌ها از Pexels</span>
+  </div>
+</footer>
+
+<script>
+  // Step list drives the live phone.
+  const phone = document.getElementById('phone');
+  const steps = [...document.querySelectorAll('.step')];
+  steps.forEach((b) => b.addEventListener('click', () => {
+    steps.forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    phone.src = b.dataset.src;
+  }));
+</script>
+</body>
+</html>
